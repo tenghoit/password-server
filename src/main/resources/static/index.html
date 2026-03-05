@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password server</title>
+</head>
+<body>
+	<h1>Password server</h1>
+	<p>This is a REST server for retrieving and storing passwords. Here are the following links to services provide on the server.</p>
+	<ol>
+		<li><a href="/request">/request</a> JSON list of all the people that have requested passwords.</li>
+		<li><a href="/auth">/auth</a> a JSON list of all the people that have successfully submitted their password</li>
+		<li><a href="/request/:username">/request/:username</a> A request for a password for the username provided.</li>
+		<li><a href="/auth/:username/:password">/auth/:username/:password</a> Attempts to authenticate the password for the username provided.</li>
+	</ol>
+</body>
+</html>
